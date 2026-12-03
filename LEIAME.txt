@@ -1,0 +1,21 @@
+GUIA DE ENFERMEIROS (Treinamento de Enfermagem) - Projeto Game POO - TI29
+Equipe: Bruno Amaral dos Santos, Fernando Bitencourt Silveira, Daniel Antunes
+Criador do jogo: Bruno Amaral dos Santos
+
+ESTRUTURA (separacao MVC, igual a Aula_MVC):
+  src/main/Principal.java            -> classe principal (main)
+  src/model/                         -> MODEL: Partida, PartidaNormal, PartidaAvancada, BancoDeDados, Config
+  src/view/                          -> VIEW: Janela, TelaBase, TelaMenu, TelaConsulta, TelaResultado,
+                                        TelaManual, TelaInstrucoes, TelaSons, Cena, Componentes, Tema,
+                                        FundoHospital, Som
+  src/controller/Controlador.java    -> CONTROLLER
+  src/audio/                         -> musica.wav e selecao.wav
+
+COMO ABRIR NO NETBEANS:
+  1. Apague o pacote antigo "treinamento" do projeto (se existir).
+  2. Copie as pastas main, model, view, controller e audio para dentro de "src" do projeto.
+  3. Project Properties > Run > Main Class: main.Principal
+  4. Clean and Build e Run.
+
+Veja o README.md: guia completo (NetBeans, VS Code, terminal), conferencia de pastas e sons, e entrega no Drive.
+Veja tambem verificar.bat / verificar.sh.
